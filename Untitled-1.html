@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+    content="width=device-width, 
+    initial-scale=1.0">
+<title>shashi's kitchen</title>
+<style>
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'arial', sans-serif;
+}
+body{
+  background-color: #FFF8F0;
+  background-image: url('https://images.creativefabrica.com/products/previews/2023/12/08/L830o5AX8/2ZGSpxAiw03rLgOlAS38sQFE6dC-desktop.jpg');
+  background-size:center;
+  color: #333;
+}
+.container{
+  max-width: 90px;
+  margin: auto;
+  padding: 20px;
+}
+h1{
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 50px;
+    color: #5B2C06;
+}
+.subtitle{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+.menu{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 20px;
+}
+.card img{
+    width: 50%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ffd166;
+}
+.card h2{
+    margin: 15px 0;
+    color: #5B2C06;
+}
+.card p{
+    
+    color: #555;
+}
+.price{
+    font-weight: bold;
+    color: #ff5a00;
+    font-size: 24px;
+    margin: 15px 0;
+}
+button{
+    display: inline-block;
+    background-color: #ff6b00;
+    color: #fff;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #e65100;
+}
+footer{
+    font-size: 20px;
+    margin: 40px 0;
+    color: #5B2C06;
+    text-align: center;
+    
+}
+header{
+  background-color: #ff6347;
+  color: #fff;
+  padding: 30px;
+  text-align: center;
+}
+nav{
+  background-color: #fffaf4;
+  padding: 15px;
+  text-align: center;
+}
+nav a{
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+.hero{
+  background-image: url('https://static.vecteezy.com/system/resources/previews/049/974/382/non_2x/top-view-of-vibrant-cultural-dishes-on-rustic-wooden-table-free-photo.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ff5a00;
+  text-shadow: 1px 1px #000;
+}
+.hero h2{
+  font-size: 40px;
+}
+.hero p{
+    margin: 20px 0;
+}
+.btn{
+    display: inline-block;
+  background-color: #ff6347;
+  color: #fff;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.section{
+  padding: 50px 20px;
+  max-width: 1000px;
+    margin: auto;
+}
+menu{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 20px;
+}
+.card{
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+footer{
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+</style> 
+</head>
+<body>
+    <header>
+        <h1>Shashi's Kitchen</h1>
+        <p>fresh ,homemade & delicious</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section class="hero" id="home">
+        <div>
+            <h2>Welcome to Shashi's Kitchen</h2>
+            <p>Discover the joy of cooking with our easy-to-follow recipes.</p>
+            <a href="#menu" class="btn">Explore Menu</a>
+        </div>
+    </section>
+    <section class="section" id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu">
+            <div class="card">
+                <img src="https://wallpaperaccess.com/full/11262727.jpg" alt="veg thali" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>veg thali</h3>
+                <p>100</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://www.cookwithmanali.com/wp-content/uploads/2019/05/Paneer-Butter-Masala-Recipe.jpg" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>paneer butter masala</h3>
+                <p>150</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://img.magnific.com/premium-photo/chicken-biryani-biriyani-served-plate-isolated-table-top-view-indian-spicy-food_689047-3926.jpg?w=2000" alt="biriyani" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>biriyani</h3>
+                <p>200</p>
+                <button class="click">Order Now</button>
+            </div>
+        <div class="card">
+            <img src="https://recipesaresimple.com/wp-content/uploads/2023/01/Easy-Kerala-Chicken-Curry-recipe.jpg"alt="chicken curry" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>chicken curry</h3>
+                <p>250</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://www.sharmispassions.com/wp-content/uploads/2012/05/dal-makhani7.jpg" alt="dal makhani" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>dal makhani</h3>
+                <p>120</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://gayathriscookspot.com/wp-content/uploads/2023/07/Mawa-Gulab-Jamun-4.jpg" alt="gulab jamun" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>gulab jamun</h3>
+                <p>80</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://im.indiatimes.in/content/2024/Mar/ras-malai-taste-atlas_65f66a7e31008.jpg?w=1200&h=900&cc=1" alt="rasmalai" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>rasmalai</h3>
+                <p>100</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="http://slurrp.com/web/_next/image?url=https:%2F%2Fimages.slurrp.com%2Fprod%2Farticles%2F077hygntp1w4.webp%3Fimpolicy%3Dslurrp-20210601%26width%3D1200%26height%3D675&w=3840&q=75" alt="jalebi" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>jalebi</h3>
+                <p>50</p>
+                <button class="click">Order Now</button>
+            </div>
+        <div class="card">
+            <img src="https://png.pngtree.com/png-vector/20250213/ourmid/pngtree-delicious-chole-bhature-a-classic-indian-dish-png-image_15456111.png" alt="chole bhature" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>chole bhature</h3>
+                <p>150</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://ohbhaiya.jp/wp-content/uploads/2023/04/PANEER-CHILLI-WITH-FRIED-RICE.jpeg" alt="butter chicken" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>fried rice with paneer chilli manchurian</h3>
+                <p>240</p>
+                <button class="click">Order Now</button>
+ </div>
+ <div class="card">
+                <img src="https://i.pinimg.com/originals/3a/4a/8f/3a4a8f72db6330b9c8bd3146e1023f7f.jpg" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>veg noodles with chicken manchurian</h3>
+                <p>150</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://i.pinimg.com/originals/e8/c4/da/e8c4dadd7dde3ad5e6a4209d7560b54f.jpg" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>kadhi with rice</h3>
+                <p>120</p>
+                <button class="click">Order Now</button>
+        </div>
+        <div class="card">
+                <img src="https://media-cdn.tripadvisor.com/media/photo-m/1280/16/9b/5f/5c/aloo-paratha-served-with.jpg" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>aalo paratha with green chutney and dahi</h3>
+                <p>180</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://img.magnific.com/premium-photo/indian-dosa-with-coconut-chutney-sambar_507704-7202.jpg?w=2000" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>dosa with sambar</h3>
+                <p>90</p>
+                <button class="click">Order Now</button>
+        
+            </div>
+            <div class="card">
+                <img src="https://img.pikbest.com/photo/20250106/traditional-south-indian-idlis-with-coconut-chutney-and-sambar_11346922.jpg!bw700" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>idali with coconut chutney and sambar</h3>
+                <p>150</p>
+                <button class="click">Order Now</button>
+</div>
+                <div class="card">
+                <img src="https://img.magnific.com/premium-photo/cold-coffee-with-ice-cream-white-tile-background-homemade-cold-latte_926199-1395354.jpg?w=996" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>cold coffe with ice cream</h3>
+                <p>100</p>
+                <button class="click">Order Now</button>
+                </div>
+                <div class="card">
+                <img src="https://img.magnific.com/premium-photo/cheese-pav-bhaji-recipe-is-street-food-bhajipav-recipe-with-addition-cheese_466689-86331.jpg?w=1060" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">     
+                <h3>cheese pav bhaji</h3>
+                <p>120</p>
+                <button class="click">Order Now</button>
+                </div>
+                <div class="card">
+                    <img src="https://recipesjunkie.com/wp-content/uploads/2025/02/Refreshing20Coconut20Matcha20Recipe-600x1070.jpg"    alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>coconut matcha</h3>
+                <p>130</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://southindianfoods.in/gallery/rasam-sadam.jpg" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>rasam rice with papad</h3>
+                <p>100</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://img.magnific.com/premium-photo/indian-style-mutton-gosht-masala-indian-lamb-meat-rogan-josh-served-with-naan_1184104-1362.jpg?w=2000" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>mutton masala with naan</h3>
+                <p>250</p>
+                <button class="click">Order Now</button>
+ </div>
+ <div class="card">
+                <img src="https://i.ytimg.com/vi/idXHmIgdxmA/maxresdefault.jpg" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>chicken korma with romali roti</h3>
+                <p>300</p>
+                <button class="click">Order Now</button>
+            </div>
+        <div class="card">
+                <img src="https://images7.alphacoders.com/596/596343.jpg" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>pizza</h3>
+                <p>200</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://png.pngtree.com/png-clipart/20250117/original/pngtree-perfectly-arranged-steamed-momos-with-chutney-png-image_20263467.png" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>momo with chutney</h3>
+                <p>120</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/068/963/908/small_2x/two-delicious-vada-pav-served-with-green-chutney-and-tamarind-chutney-on-metal-tray-photo.jpg" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>vada pav</h3>
+                <p>50</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://dosaexpressbd.com/wp-content/uploads/2022/11/Raj-Kachori-1.jpg" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>raj kachori</h3>
+                <p>80</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="card">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEM3mk-wx18PXz2PMBSuW03eFY-IWYHL8nH9H17xJh_w-f-b1d5SvGSZHyhlVDn33rDt-tQIuNlTcV9Yo_NQVvDfvey3IQyz8KoOcckl2Fz_7HrSiH684_TbzyNVrRRc_o-vwuVbWE5YHD/s1600/tamatar+chat.jpg" alt="paneer butter masala" style="width: 30%; height: 200px; object-fit: cover; border-radius: 10px;">
+                <h3>banasar tamater chat</h3>
+                <p>60</p>
+                <button class="click">Order Now</button>
+            </div>
+            <div class="hours">
+                <h3>Opening Hours</h3>
+                <p>Monday - Friday: 10:00 AM - 10:00 PM</p>
+                <p>Saturday - Sunday: 12:00 PM - 11:00 PM</p>
+            </div>
+        </section>
+    <section class="section" id="about">
+        <h2>About Us</h2>
+        <p>Shashi's Kitchen is a family-owned restaurant that has been serving delicious meals for over 10 years. Our passion for cooking and commitment to quality ingredients ensures that every dish we serve is a delight to the senses.</p>
+    </section>
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <br>
+        <p>lucknow , uttar pradesh</p>
+        <p><link rel="stylesheet" href="https://github.com/kushwahakhushi165-rgb/shashi-food-website.git"></p>
+        echo "# shashi-s-kitchen" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/kushwahakhushi165-rgb/shashi-s-kitchen.git
+git push -u origin main
+        <p>Email:shashi165@gmail.com</p>
+    </section>
+        <footer>
+        <p>&copy; 2026 Shashi's Kitchen. All rights reserved.</p>
+    </footer>
+</body>
+</html>
